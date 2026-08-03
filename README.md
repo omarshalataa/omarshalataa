@@ -1,8 +1,8 @@
-<h1 data-importer="text" align="left">Hi 👋! My name is oamr shalata</h1>
+<h1 data-importer="text" align="left">Hi 👋! My name is omar shalata</h1>
 
 ###
 
-<h3 data-importer="text" align="center">Computer Science Student | Aspiring .NET Backend Developer</h3>
+<h2 data-importer="text" align="left">Computer Science Student | Aspiring .NET Backend Developer</h2>
 
 ###
 
@@ -38,9 +38,5 @@
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="50" height="35" alt="linkedin logo"  />
   <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="50" height="35" alt="gmail logo"  />
 </div>
-
-###
-
-<img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
 
 ###
