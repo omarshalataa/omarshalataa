@@ -51,7 +51,6 @@ Computer Science Student | Aspiring .NET Backend Developer
   <img width="12"/>
   <img src="https://skillicons.dev/icons?i=vscode" height="35"/>
   <img width="12"/>
-  <img src="https://skillicons.dev/icons?i=postman" height="35"/>
 </div>
 
 ---
