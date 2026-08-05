@@ -2,7 +2,7 @@
 
 ###
 
-<h2 data-importer="text" align="center">Computer Science Student | Aspiring .NET Backend Developer</h2>
+<h2 data-importer="text" align="center">Computer Science Student | Aspiring Software Engineer | Backend .NET Developer</h2>
 
 ###
 
